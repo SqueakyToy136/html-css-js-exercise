@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AppDevt Exercise 1</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .portfolio-item {
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+        .portfolio-title:hover {
+            color: blueviolet;
+            cursor: pointer;
+        }
+        .container.mt-5 {
+            background-color: rgb(253, 247, 130);
+            text-align: left;
+            margin-top: 10px;
+            margin-bottom: 50px;
+        }
+        .img-fluid {
+            display: flex;
+            justify-content: left;
+        }
+        .col-md-10-portfolio-item {
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+
+<!-- top page stuff -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <a class="navbar-brand" href="#">Stuff I've written</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav">
+            <li class="nav-item active">
+                <a class="nav-link" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#portfolio">Stories</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#contact">throw a pie at me</a>
+            </li>
+        </ul>
+    </div>
+</nav>
+<!-- displaying the menu items -->
+<div class="container mt-5" id="portfolio">
+    <h2>My Stories</h2>
+    <div class="row">
+        <div class="col-md-10 portfolio-item">
+            <img src="https://bulbagarden.net/attachments/gg-cover-png.215603/" class="img-fluid" alt="Project 1">
+            <h5 class="portfolio-title" data-toggle="modal" data-target="#project1Modal">Glamorous Gold</h5>
+            <p>Animal Crossing New Horizons romance story.</p>
+        </div>
+        <div class="col-md-10 portfolio-item">
+            <img src="https://bulbagarden.net/attachments/bn-new-cover-png.217123/" class="img-fluid" alt="Project 2">
+            <h5 class="portfolio-title" data-toggle="modal" data-target="#project2Modal">The Brightest Night</h5>
+            <p>Pokemon Sword nuzlocke story.</p>
+        </div>
+        <div class="col-md-10 portfolio-item">
+            <img src="https://bulbagarden.net/attachments/oam-cover-png.215512/" class="img-fluid" alt="Project 3">
+            <h5 class="portfolio-title" data-toggle="modal" data-target="#project3Modal">Our Arbitrary Moments</h5>
+            <p>Pokemon Violet romance story.</p>
+        </div>
+    </div>
+</div>
+<!-- detailed information from pop ups -->
+<div class="modal fade" id="project1Modal" tabindex="-1" role="dialog" aria-labelledby="project1ModalLabel" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="project1ModalLabel">Glamorous Gold Synopsis</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                This Island Representative thing was supposed to be a hobby at most. Vincent himself never believed he would be able to bring Postbark to the heights that it did. With all the friends he's made there, he never considered just how prized their companionship was. And it may have taken a certain sparkle bear to help him realize that. But would he ever see her again?
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="project2Modal" tabindex="-1" role="dialog" aria-labelledby="project2ModalLabel" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="project2ModalLabel">The Brightest Night Synopsis</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                Flare never saw herself as the adventurous type, nor the kind to leave Postwick on a grand journey. But before she knew it, she was already off on her Gym Challenge, learning firsthand how fun making friends with people and Pokémon alike could be, as well as what being a strong trainer truly meant. Yet, nothing could've prepared someone as meek as her for the dangers that awaited her behind the scenes. When mysterious rumours and disasters relating to the Dynamax phenomenon made their rounds just as she did, she started to wonder if there was more to her role than just a trainer trying this Pokémon thing out for fun. Her battles for the badges would soon unravel something far darker, from one mysterious encounter to the next.
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="project3Modal" tabindex="-1" role="dialog" aria-labelledby="project3ModalLabel" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="project3ModalLabel">Our Arbitrary Moments Synopsis</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                "Oh heck yeah, to the academy I go! It begins, perils and Pokémon adventures await! Look out, because now I'm ready for Momo's big moment! I love... adventure!" Gym badges, Star shenanigans, and Titan Pokémon, oh my! There was nothing that got Momo excited more than the idea of living out a friend-filled academy life in her journey to finally make a name for herself. But what was up with that grumpy sandwich guy...?
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container mt-5" id="contact">
+    <h2>this is where you throw a pie at me</h2>
+    <form id="contactForm">
+        <div class="form-group">
+            <label for="name">your name</label>
+            <input type="text" class="form-control" id="name" required>
+        </div>
+        <div class="form-group">
+            <label for="email">your email</label>
+            <input type="email" class="form-control" id="email" required>
+        </div>
+        <div class="form-group">
+            <label for="message">what do you want the pie to say</label>
+            <textarea class="form-control" id="message" rows="3" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">submit pie</button>
+    </form>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+<script>
+    document.getElementById('contactForm').addEventListener('submit', function(event) {
+        document.getElementById('contactForm').reset();
+        event.preventDefault();
+        alert('ow');
+    });
+
+    const portfolioTitles = document.querySelectorAll('.portfolio-title');
+    portfolioTitles.forEach(title => {
+        title.addEventListener('click', function() {
+            document.getElementById('portfolio').style.backgroundColor = '#ff9900';
+        });
+    });
+</script>
+
+</body>
+</html>
